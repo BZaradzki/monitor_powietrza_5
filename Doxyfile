@@ -1,0 +1,33 @@
+# Doxyfile – konfiguracja dokumentacji projektu
+# Generowanie: cmake .. -DBUILD_DOCS=ON && cmake --build . --target docs
+
+PROJECT_NAME           = "Monitor Jakości Powietrza"
+PROJECT_NUMBER         = 2.0
+PROJECT_BRIEF          = "Aplikacja monitorująca jakość powietrza w Polsce (GIOŚ API v1)"
+OUTPUT_DIRECTORY       = docs
+OUTPUT_LANGUAGE        = Polish
+
+INPUT                  = src/
+RECURSIVE              = YES
+FILE_PATTERNS          = *.h *.cpp
+
+EXTRACT_ALL            = YES
+EXTRACT_PRIVATE        = YES
+EXTRACT_STATIC         = YES
+
+GENERATE_HTML          = YES
+HTML_OUTPUT            = html
+GENERATE_LATEX         = NO
+
+HAVE_DOT               = NO
+
+# Pokaż grafy zależności klas (wymaga graphviz)
+CLASS_DIAGRAMS         = YES
+
+WARN_IF_UNDOCUMENTED   = YES
+QUIET                  = NO
+
+# Styl wyjścia
+HTML_COLORSTYLE        = LIGHT
+DISABLE_INDEX          = NO
+GENERATE_TREEVIEW      = YES
